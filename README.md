@@ -15,16 +15,14 @@ Adds WinningHunter product research to Claude Code:
 ## Install
 
 ```bash
-export WH_API_KEY="wh_..."        # add to your shell profile
-```
-
-```bash
 claude plugin marketplace add /path/to/winninghunter-plugin
 ```
 
 ```bash
 claude plugin install winninghunter@winninghunter-marketplace
 ```
+
+Claude Code asks for your **WinningHunter API key** when the plugin is enabled and stores it securely (system keychain). It is used for both the MCP server and the CLI. As an alternative you can set `export WH_API_KEY="wh_..."`, which the CLI also reads.
 
 Or for a one-off session: `claude --plugin-dir /path/to/winninghunter-plugin`.
 

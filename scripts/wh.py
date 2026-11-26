@@ -14,7 +14,8 @@ Usage:
   wh.py brands
   wh.py raw METHOD /api/v1/PATH [--param k=v ...] [--json '{...}']
 
-Auth: reads WH_API_KEY from the environment and sends it as X-API-Key.
+Auth: uses the key saved in the plugin settings (CLAUDE_PLUGIN_OPTION_API_KEY),
+or WH_API_KEY, and sends it as X-API-Key.
 Every call costs 1 programmatic credit (including `credits`). 60 req/min.
 """
 import argparse
@@ -36,9 +37,11 @@ def die(msg, code=1):
 
 
 def request(method, path, params=None, body=None):
-    key = os.environ.get("WH_API_KEY", "").strip()
+    # Key saved when the plugin was enabled (Claude Code exposes it as
+    # CLAUDE_PLUGIN_OPTION_API_KEY), else the WH_API_KEY environment variable.
+    key = (os.environ.get("CLAUDE_PLUGIN_OPTION_API_KEY") or os.environ.get("WH_API_KEY") or "").strip()
     if not key:
-        die("WH_API_KEY is not set. Get a key at https://app.winninghunter.com/api")
+        die("No WinningHunter API key. Enter it when enabling the plugin, or set WH_API_KEY. Get a key at https://app.winninghunter.com/api")
     if not path.startswith("/api/"):
         die("Path must start with /api/ (use /api/v1/...)")
 

@@ -1,6 +1,6 @@
 {
   "name": "winninghunter",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "WinningHunter product research for Claude Code: MCP tools plus a REST CLI for TikTok Shop, Meta/Pinterest/TikTok ads, Shopify store explorer, brands and Exploding Topics.",
   "author": {
     "name": "WinningHunter plugin"
@@ -17,5 +17,14 @@
   ],
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://app.winninghunter.com/privacy"
+  "privacyPolicyUrl": "https://app.winninghunter.com/privacy",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "WinningHunter API key",
+      "description": "Your WinningHunter API key (starts with wh_). Get it at https://app.winninghunter.com/api",
+      "sensitive": true,
+      "required": true
+    }
+  }
 }
