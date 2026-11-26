@@ -1,0 +1,16 @@
+{
+  "name": "winninghunter-marketplace",
+  "owner": {
+    "name": "WinningHunter plugin"
+  },
+  "metadata": {
+    "description": "WinningHunter product, ad and store research for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "winninghunter",
+      "source": "./",
+      "description": "WinningHunter MCP tools + REST CLI for product, ad and store research."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "winninghunter": {
+      "type": "http",
+      "url": "https://app.winninghunter.com/mcp",
+      "headers": {
+        "X-API-Key": "${WH_API_KEY}"
+      }
+    }
+  }
+}

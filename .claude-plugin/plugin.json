@@ -1,0 +1,21 @@
+{
+  "name": "winninghunter",
+  "version": "1.0.0",
+  "description": "WinningHunter product research for Claude Code: MCP tools plus a REST CLI for TikTok Shop, Meta/Pinterest/TikTok ads, Shopify store explorer, brands and Exploding Topics.",
+  "author": {
+    "name": "WinningHunter plugin"
+  },
+  "homepage": "https://app.winninghunter.com/docs",
+  "keywords": [
+    "winninghunter",
+    "product-research",
+    "dropshipping",
+    "tiktok-shop",
+    "ads",
+    "shopify",
+    "mcp"
+  ],
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://app.winninghunter.com/privacy"
+}
